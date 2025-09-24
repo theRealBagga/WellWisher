@@ -1,0 +1,99 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base body styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+  transition: background 1s ease;
+}
+
+/* Day and Night themes */
+.day {
+  background: linear-gradient(to bottom, #70cdff, #cbfeff);
+  color: #222;
+}
+
+.night {
+  background: linear-gradient(to bottom, #283949, #375c62);
+  color: #fff;
+}
+
+/* Container */
+.main-container {
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Headings */
+#hbd {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Elegant Birthday Wish Paragraph */
+#time-remaining-para {
+  font-weight: bold;
+  font-style: italic;
+  font-family: 'Great Vibes', cursive, 'Poppins', sans-serif;
+  font-size: 1.9rem;
+  color: #ff4081;
+  margin-bottom: 15px;
+  transition: all 0.5s ease-in-out;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Timer */
+#timer {
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive text scaling */
+@media (max-width: 768px) {
+  #hbd {
+    font-size: 1.8rem;
+  }
+  #time-remaining-para {
+    font-size: 1.3rem;
+  }
+  #timer {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #hbd {
+    font-size: 1.5rem;
+  }
+  #time-remaining-para {
+    font-size: 1.1rem;
+  }
+  #timer {
+    font-size: 1rem;
+  }
+}
